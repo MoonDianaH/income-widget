@@ -1,0 +1,11 @@
+{
+  "theme": "dark",
+  "monthly_income": 15000.0,
+  "is_new_hire": false,
+  "month_start_day": 1,
+  "work_start": "09:00",
+  "work_end": "18:00",
+  "lunch_start": "12:00",
+  "lunch_end": "13:00",
+  "payday": 15
+}

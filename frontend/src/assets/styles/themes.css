@@ -1,0 +1,64 @@
+@import './variables.css';
+
+[data-theme="dark"] {
+  --bg: #1a1a2e;
+  --card-today-bg: #222e26;
+  --card-today-border: #4CAF50;
+  --card-today-fg: #4CAF50;
+  --card-today-label: #999999;
+  --card-month-bg: #1e2533;
+  --card-month-border: #2196F3;
+  --card-month-fg: #2196F3;
+  --card-month-label: #999999;
+  --bar-bg: #222240;
+  --text-primary: #cccccc;
+  --text-secondary: #666688;
+  --text-muted: #555566;
+  --surface: #1e1e36;
+  --entry-bg: #2a2a4a;
+  --entry-fg: #cccccc;
+  --entry-border: #333333;
+  --btn-cancel-bg: #444444;
+  --btn-cancel-fg: #cccccc;
+  --btn-save-bg: #4CAF50;
+  --btn-save-fg: #ffffff;
+  --header-bg: #202033;
+}
+
+[data-theme="light"] {
+  --bg: #ffffff;
+  --card-today-bg: #e8f0e8;
+  --card-today-border: #43A047;
+  --card-today-fg: #2E7D32;
+  --card-today-label: #888888;
+  --card-month-bg: #e8eef5;
+  --card-month-border: #1E88E5;
+  --card-month-fg: #1565C0;
+  --card-month-label: #888888;
+  --bar-bg: #eeeeee;
+  --text-primary: #333333;
+  --text-secondary: #888888;
+  --text-muted: #bbbbbb;
+  --surface: #f5f5f5;
+  --entry-bg: #ffffff;
+  --entry-fg: #333333;
+  --entry-border: #dddddd;
+  --btn-cancel-bg: #eeeeee;
+  --btn-cancel-fg: #666666;
+  --btn-save-bg: #4CAF50;
+  --btn-save-fg: #ffffff;
+  --header-bg: #edeeef;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-ui);
+  background: var(--bg);
+  color: var(--text-primary);
+  transition: background var(--transition), color var(--transition);
+}

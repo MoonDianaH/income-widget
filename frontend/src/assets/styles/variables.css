@@ -1,0 +1,7 @@
+:root {
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --font-mono: 'Consolas', 'Cascadia Code', monospace;
+  --font-ui: 'Microsoft YaHei UI', 'Segoe UI', system-ui, sans-serif;
+  --transition: 0.2s ease;
+}

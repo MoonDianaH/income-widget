@@ -1,0 +1,11 @@
+__pycache__/
+node_modules/
+.idea/
+.superpowers/
+docs/superpowers/
+*.tsbuildinfo
+backend/config.json
+config.json
+widget.py
+start.cmd
+stop.cmd
