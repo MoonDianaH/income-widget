@@ -188,8 +188,19 @@ class IncomeCalculator:
             now = datetime.now()
         return f"{now.month}月薪资"
 
-    def payday_label(self):
-        return f"{self._config['payday']}号发薪"
+    def payday_label(self, now=None):
+        if now is None:
+            now = datetime.now()
+        payday = self._config["payday"]
+        if now.day <= payday:
+            target = now.replace(day=payday)
+        else:
+            if now.month == 12:
+                target = now.replace(year=now.year + 1, month=1, day=payday)
+            else:
+                target = now.replace(month=now.month + 1, day=payday)
+        delta = (target.date() - now.date()).days
+        return f"距离{payday}号发薪还有{delta}天"
 
     def set_config(self, config):
         self._config = config
